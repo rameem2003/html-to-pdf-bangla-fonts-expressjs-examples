@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      @font-face {
+        font-family: "Bangla";
+        src: url("{{FONT_PATH}}") format("truetype");
+        font-weight: normal;
+        font-style: normal;
+      }
+
+      body {
+        font-family: "Bangla" !important;
+        padding: 40px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+
+      p {
+        font-size: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>ইনভয়েস</h1>
+
+    <p>নাম: {{name}}</p>
+    <p>বার্তা: {{message}}</p>
+  </body>
+</html>
